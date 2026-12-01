@@ -365,7 +365,10 @@ export function History() {
               <h3>{data.total} saved analyses</h3>
               <span className="muted">Newest first</span>
             </div>
-            <TrackList items={data.items} onDelete={remove} />
+            <div className="delete-btn">
+              <TrackList items={data.items} onDelete={remove} />
+            </div>
+
             <div className="pagination">
               <button
                 className="button secondary"

@@ -186,6 +186,10 @@ h3 {
     gap: 15px
 }
 
+.delete-btn svg {
+    color: aliceblue;
+}
+
 .panel+.panel {
     margin-top: 18px
 }
